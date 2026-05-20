@@ -1,0 +1,160 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Prism palette — only the tokens used as semantic variables live here.
+ * Full ramp lives in `prism.css` (imported below) as utility-class names
+ * if you ever need a one-off shade.
+ */
+
+@layer base {
+  :root {
+    /* ---------- LIGHT ---------- */
+    --background: 250 100% 99%;        /* Neutral 50  #FAFAFF */
+    --foreground: 228 22% 12%;         /* Neutral 800 #292E40 */
+
+    --card: 0 0% 100%;
+    --card-foreground: 228 22% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 228 22% 12%;
+
+    --primary: 215 80% 49%;            /* Blue 700 #1B6DE0 */
+    --primary-foreground: 250 100% 99%;
+
+    --secondary: 240 33% 96%;          /* Neutral 200 #F2F2FA */
+    --secondary-foreground: 228 22% 12%;
+
+    --muted: 240 33% 96%;
+    --muted-foreground: 226 19% 47%;   /* Neutral 600 #58627F */
+
+    --accent: 240 33% 96%;
+    --accent-foreground: 228 22% 12%;
+
+    --destructive: 354 72% 47%;        /* Red 700 #CC2132 */
+    --destructive-foreground: 250 100% 99%;
+
+    --border: 240 22% 90%;             /* Neutral 350 #E4E4F0 */
+    --input: 240 22% 90%;
+    --ring: 215 80% 49%;
+
+    --radius: 0.75rem;
+
+    /* Semantic */
+    --success: 156 76% 44%;            /* Green 700 #1FC281 */
+    --success-tint: 156 32% 13%;
+    --warning: 41 95% 55%;             /* Yellow 700 #F9B21D */
+    --warning-tint: 30 47% 16%;
+    --danger: 354 72% 47%;
+    --danger-tint: 4 41% 14%;
+    --info: 201 73% 50%;               /* Sky-Blue 700 */
+    --info-tint: 209 47% 16%;
+    --brand-quiet: 215 65% 16%;        /* Blue 1000 #14253E */
+  }
+
+  .dark {
+    /* ---------- DARK ---------- */
+    --background: 226 25% 12%;         /* Neutral 950 #171A24 */
+    --foreground: 250 100% 99%;        /* Neutral 50  #FAFAFF */
+
+    --card: 228 24% 17%;               /* Neutral 900 #202432 */
+    --card-foreground: 250 100% 99%;
+
+    --popover: 228 22% 12%;            /* Neutral 800 #292E40 */
+    --popover-foreground: 250 100% 99%;
+
+    --primary: 215 80% 49%;            /* Blue 700 #1B6DE0 */
+    --primary-foreground: 250 100% 99%;
+
+    --secondary: 228 22% 21%;          /* Neutral 700 #31384D */
+    --secondary-foreground: 250 100% 99%;
+
+    --muted: 228 22% 17%;              /* Neutral 900 */
+    --muted-foreground: 222 19% 64%;   /* Neutral 550 #929BB8 */
+
+    --accent: 228 22% 21%;             /* Neutral 700 */
+    --accent-foreground: 250 100% 99%;
+
+    --destructive: 354 72% 47%;
+    --destructive-foreground: 250 100% 99%;
+
+    --border: 226 21% 34%;             /* Neutral 650 #434C69 */
+    --input: 226 21% 34%;
+    --ring: 215 80% 70%;               /* Blue 500 #7AABEF */
+
+    /* Semantic */
+    --success: 156 76% 44%;
+    --success-tint: 156 32% 13%;       /* Green 1000 #13342A */
+    --warning: 41 95% 55%;
+    --warning-tint: 30 47% 16%;        /* Yellow 1000 #3E2B18 */
+    --danger: 354 72% 47%;
+    --danger-tint: 4 41% 14%;          /* Red 1000 #361917 */
+    --info: 201 73% 50%;
+    --info-tint: 209 47% 16%;          /* Sky-Blue 1000 #142D3C */
+    --brand-quiet: 215 65% 16%;        /* Blue 1000 #14253E */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    font-feature-settings: "ss01" 1, "cv11" 1, "rlig" 1, "calt" 1;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family:
+      "Inter",
+      system-ui,
+      -apple-system,
+      "Segoe UI",
+      sans-serif;
+  }
+}
+
+/* -------------------- Polka dot + ornamental backdrops -------------------- */
+
+/* Polka dot — used on hero blocks. Two-layer for depth. */
+.polka {
+  background-image:
+    radial-gradient(hsl(var(--foreground) / 0.07) 1.5px, transparent 1.6px),
+    radial-gradient(hsl(var(--foreground) / 0.04) 1px, transparent 1.1px);
+  background-size: 22px 22px, 11px 11px;
+  background-position: 0 0, 5px 5px;
+}
+
+/* Smaller, denser dot grid — used inside the preview surface. */
+.dotgrid {
+  background-image: radial-gradient(
+    hsl(var(--foreground) / 0.09) 1px,
+    transparent 1px
+  );
+  background-size: 16px 16px;
+}
+
+/* Subtle inner stroke + soft outer ring for elevated cards */
+.ring-elev {
+  box-shadow:
+    inset 0 0 0 1px hsl(var(--border)),
+    0 1px 0 0 hsl(var(--foreground) / 0.02),
+    0 12px 32px -16px hsl(0 0% 0% / 0.5);
+}
+
+/* Hairline divider used between rows in dense lists */
+.hairline {
+  border-color: hsl(var(--border) / 0.7);
+}
+
+/* Hide scrollbars globally but keep scroll functional */
+* {
+  scrollbar-width: none; /* Firefox */
+}
+*::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  background: transparent;
+}

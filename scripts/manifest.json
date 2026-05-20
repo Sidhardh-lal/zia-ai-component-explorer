@@ -1,0 +1,520 @@
+[
+  {
+    "slug": "field-input-field",
+    "name": "Field / Input Field",
+    "category": "Field",
+    "pageName": "\ud83d\udd34 Zia AI - Field",
+    "figmaNodeId": "1268:19115",
+    "type": "COMPONENT",
+    "variants": [
+      {
+        "id": "default",
+        "name": "Default",
+        "rawName": "Default",
+        "figmaNodeId": "1268:19115",
+        "thumbnail": "/components/field-input-field/default.png",
+        "intrinsicWidth": 1186,
+        "intrinsicHeight": 128,
+        "props": null
+      }
+    ]
+  },
+  {
+    "slug": "input-input-ai-mark",
+    "name": "Input / Input AI Mark",
+    "category": "Mark",
+    "pageName": "\ud83d\udd34 Zia AI Mark - Final",
+    "figmaNodeId": "1268:19338",
+    "type": "COMPONENT_SET",
+    "variants": [
+      {
+        "id": "state-simple",
+        "name": "Simple",
+        "rawName": "State=Simple",
+        "figmaNodeId": "1268:19333",
+        "thumbnail": "/components/input-input-ai-mark/state-simple.png",
+        "intrinsicWidth": 64,
+        "intrinsicHeight": 64,
+        "props": {
+          "State": "Simple"
+        }
+      },
+      {
+        "id": "state-coloured",
+        "name": "Coloured",
+        "rawName": "State=Coloured",
+        "figmaNodeId": "1268:19337",
+        "thumbnail": "/components/input-input-ai-mark/state-coloured.png",
+        "intrinsicWidth": 64,
+        "intrinsicHeight": 64,
+        "props": {
+          "State": "Coloured"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "agent-agent-avatar",
+    "name": "Agent / Agent Avatar",
+    "category": "Agents",
+    "pageName": "\ud83d\udd34 Zia AI - Agents",
+    "figmaNodeId": "1268:19677",
+    "type": "COMPONENT",
+    "variants": [
+      {
+        "id": "default",
+        "name": "Default",
+        "rawName": "Default",
+        "figmaNodeId": "1268:19677",
+        "thumbnail": "/components/agent-agent-avatar/default.png",
+        "intrinsicWidth": 180,
+        "intrinsicHeight": 180,
+        "props": null
+      }
+    ]
+  },
+  {
+    "slug": "tag-zia-tag",
+    "name": "Tag / Zia Tag",
+    "category": "CTA",
+    "pageName": "\ud83d\udd34 Zia AI - CTA",
+    "figmaNodeId": "1268:19908",
+    "type": "COMPONENT",
+    "variants": [
+      {
+        "id": "default",
+        "name": "Default",
+        "rawName": "Default",
+        "figmaNodeId": "1268:19908",
+        "thumbnail": "/components/tag-zia-tag/default.png",
+        "intrinsicWidth": 392,
+        "intrinsicHeight": 92,
+        "props": null
+      }
+    ]
+  },
+  {
+    "slug": "ai-button-primary",
+    "name": "AI-Button-Primary",
+    "category": "Buttons",
+    "pageName": "\ud83d\udd34 Buttons",
+    "figmaNodeId": "1229:6195",
+    "type": "COMPONENT_SET",
+    "variants": [
+      {
+        "id": "property-1-large",
+        "name": "Large",
+        "rawName": "Property 1=Large",
+        "figmaNodeId": "1229:6196",
+        "thumbnail": "/components/ai-button-primary/property-1-large.png",
+        "intrinsicWidth": 604,
+        "intrinsicHeight": 136,
+        "props": {
+          "Property 1": "Large"
+        }
+      },
+      {
+        "id": "property-1-medium",
+        "name": "Medium",
+        "rawName": "Property 1=Medium",
+        "figmaNodeId": "1229:6201",
+        "thumbnail": "/components/ai-button-primary/property-1-medium.png",
+        "intrinsicWidth": 604,
+        "intrinsicHeight": 120,
+        "props": {
+          "Property 1": "Medium"
+        }
+      },
+      {
+        "id": "property-1-small",
+        "name": "Small",
+        "rawName": "Property 1=Small",
+        "figmaNodeId": "1229:6206",
+        "thumbnail": "/components/ai-button-primary/property-1-small.png",
+        "intrinsicWidth": 604,
+        "intrinsicHeight": 104,
+        "props": {
+          "Property 1": "Small"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "ai-button-gradeint",
+    "name": "AI-Button-Gradeint",
+    "category": "Buttons",
+    "pageName": "\ud83d\udd34 Buttons",
+    "figmaNodeId": "1229:6244",
+    "type": "COMPONENT_SET",
+    "variants": [
+      {
+        "id": "property-1-button-large",
+        "name": "Button-Large",
+        "rawName": "Property 1=Button-Large",
+        "figmaNodeId": "1229:6245",
+        "thumbnail": "/components/ai-button-gradeint/property-1-button-large.png",
+        "intrinsicWidth": 604,
+        "intrinsicHeight": 136,
+        "props": {
+          "Property 1": "Button-Large"
+        }
+      },
+      {
+        "id": "property-1-button-medium",
+        "name": "Button-Medium",
+        "rawName": "Property 1=Button-Medium",
+        "figmaNodeId": "1229:6250",
+        "thumbnail": "/components/ai-button-gradeint/property-1-button-medium.png",
+        "intrinsicWidth": 604,
+        "intrinsicHeight": 120,
+        "props": {
+          "Property 1": "Button-Medium"
+        }
+      },
+      {
+        "id": "property-1-button-small",
+        "name": "Button-Small",
+        "rawName": "Property 1=Button-Small",
+        "figmaNodeId": "1229:6255",
+        "thumbnail": "/components/ai-button-gradeint/property-1-button-small.png",
+        "intrinsicWidth": 604,
+        "intrinsicHeight": 104,
+        "props": {
+          "Property 1": "Button-Small"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "ai-short-button-primary",
+    "name": "AI-Short-Button-Primary",
+    "category": "Buttons",
+    "pageName": "\ud83d\udd34 Buttons",
+    "figmaNodeId": "1229:6359",
+    "type": "COMPONENT_SET",
+    "variants": [
+      {
+        "id": "property-1-large",
+        "name": "Large",
+        "rawName": "Property 1=Large",
+        "figmaNodeId": "1229:6360",
+        "thumbnail": "/components/ai-short-button-primary/property-1-large.png",
+        "intrinsicWidth": 136,
+        "intrinsicHeight": 136,
+        "props": {
+          "Property 1": "Large"
+        }
+      },
+      {
+        "id": "property-1-medium",
+        "name": "Medium",
+        "rawName": "Property 1=Medium",
+        "figmaNodeId": "1229:6363",
+        "thumbnail": "/components/ai-short-button-primary/property-1-medium.png",
+        "intrinsicWidth": 120,
+        "intrinsicHeight": 120,
+        "props": {
+          "Property 1": "Medium"
+        }
+      },
+      {
+        "id": "property-1-small-medium",
+        "name": "Small-Medium",
+        "rawName": "Property 1=Small-Medium",
+        "figmaNodeId": "1229:6366",
+        "thumbnail": "/components/ai-short-button-primary/property-1-small-medium.png",
+        "intrinsicWidth": 112,
+        "intrinsicHeight": 112,
+        "props": {
+          "Property 1": "Small-Medium"
+        }
+      },
+      {
+        "id": "property-1-small",
+        "name": "Small",
+        "rawName": "Property 1=Small",
+        "figmaNodeId": "1229:6369",
+        "thumbnail": "/components/ai-short-button-primary/property-1-small.png",
+        "intrinsicWidth": 104,
+        "intrinsicHeight": 104,
+        "props": {
+          "Property 1": "Small"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "ai-short-button-gradient",
+    "name": "AI-Short-Button-Gradient",
+    "category": "Buttons",
+    "pageName": "\ud83d\udd34 Buttons",
+    "figmaNodeId": "1229:6389",
+    "type": "COMPONENT_SET",
+    "variants": [
+      {
+        "id": "property-1-small-medium",
+        "name": "Small-Medium",
+        "rawName": "Property 1=Small-Medium",
+        "figmaNodeId": "1229:6390",
+        "thumbnail": "/components/ai-short-button-gradient/property-1-small-medium.png",
+        "intrinsicWidth": 112,
+        "intrinsicHeight": 112,
+        "props": {
+          "Property 1": "Small-Medium"
+        }
+      },
+      {
+        "id": "property-1-small",
+        "name": "Small",
+        "rawName": "Property 1=Small",
+        "figmaNodeId": "1229:6393",
+        "thumbnail": "/components/ai-short-button-gradient/property-1-small.png",
+        "intrinsicWidth": 104,
+        "intrinsicHeight": 104,
+        "props": {
+          "Property 1": "Small"
+        }
+      },
+      {
+        "id": "property-1-medium",
+        "name": "Medium",
+        "rawName": "Property 1=Medium",
+        "figmaNodeId": "1229:6396",
+        "thumbnail": "/components/ai-short-button-gradient/property-1-medium.png",
+        "intrinsicWidth": 120,
+        "intrinsicHeight": 120,
+        "props": {
+          "Property 1": "Medium"
+        }
+      },
+      {
+        "id": "property-1-large",
+        "name": "Large",
+        "rawName": "Property 1=Large",
+        "figmaNodeId": "1229:6399",
+        "thumbnail": "/components/ai-short-button-gradient/property-1-large.png",
+        "intrinsicWidth": 136,
+        "intrinsicHeight": 136,
+        "props": {
+          "Property 1": "Large"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "chat-bubble",
+    "name": "Chat Bubble",
+    "category": "Chat Bubble",
+    "pageName": "\ud83d\udd34 Chat Bubble",
+    "figmaNodeId": "1176:5856",
+    "type": "COMPONENT_SET",
+    "variants": [
+      {
+        "id": "state-normal",
+        "name": "Normal",
+        "rawName": "State=Normal",
+        "figmaNodeId": "1176:5857",
+        "thumbnail": "/components/chat-bubble/state-normal.png",
+        "intrinsicWidth": 1456,
+        "intrinsicHeight": 524,
+        "props": {
+          "State": "Normal"
+        }
+      },
+      {
+        "id": "state-minimised",
+        "name": "Minimised",
+        "rawName": "State=Minimised",
+        "figmaNodeId": "1176:5920",
+        "thumbnail": "/components/chat-bubble/state-minimised.png",
+        "intrinsicWidth": 1456,
+        "intrinsicHeight": 436,
+        "props": {
+          "State": "Minimised"
+        }
+      },
+      {
+        "id": "state-content-3-line",
+        "name": "Content 3 Line",
+        "rawName": "State=Content 3 Line",
+        "figmaNodeId": "1176:5983",
+        "thumbnail": "/components/chat-bubble/state-content-3-line.png",
+        "intrinsicWidth": 1456,
+        "intrinsicHeight": 512,
+        "props": {
+          "State": "Content 3 Line"
+        }
+      },
+      {
+        "id": "state-content-expanded",
+        "name": "Content Expanded",
+        "rawName": "State=Content Expanded",
+        "figmaNodeId": "1176:6046",
+        "thumbnail": "/components/chat-bubble/state-content-expanded.png",
+        "intrinsicWidth": 1456,
+        "intrinsicHeight": 684,
+        "props": {
+          "State": "Content Expanded"
+        }
+      },
+      {
+        "id": "state-content-bottom-crop",
+        "name": "Content Bottom Crop",
+        "rawName": "State=Content Bottom Crop",
+        "figmaNodeId": "1176:6109",
+        "thumbnail": "/components/chat-bubble/state-content-bottom-crop.png",
+        "intrinsicWidth": 1456,
+        "intrinsicHeight": 720,
+        "props": {
+          "State": "Content Bottom Crop"
+        }
+      },
+      {
+        "id": "state-content-top-crop",
+        "name": "Content Top Crop",
+        "rawName": "State=Content Top Crop",
+        "figmaNodeId": "1176:6173",
+        "thumbnail": "/components/chat-bubble/state-content-top-crop.png",
+        "intrinsicWidth": 1456,
+        "intrinsicHeight": 684,
+        "props": {
+          "State": "Content Top Crop"
+        }
+      },
+      {
+        "id": "state-att-preview-pdf",
+        "name": "Att Preview PDF",
+        "rawName": "State=Att Preview PDF",
+        "figmaNodeId": "1265:8544",
+        "thumbnail": "/components/chat-bubble/state-att-preview-pdf.png",
+        "intrinsicWidth": 1456,
+        "intrinsicHeight": 604,
+        "props": {
+          "State": "Att Preview PDF"
+        }
+      },
+      {
+        "id": "state-att-preview-image",
+        "name": "Att Preview Image",
+        "rawName": "State=Att Preview Image",
+        "figmaNodeId": "1265:8607",
+        "thumbnail": "/components/chat-bubble/state-att-preview-image.png",
+        "intrinsicWidth": 1456,
+        "intrinsicHeight": 604,
+        "props": {
+          "State": "Att Preview Image"
+        }
+      },
+      {
+        "id": "state-att-preview-photo",
+        "name": "Att Preview Photo",
+        "rawName": "State=Att Preview Photo",
+        "figmaNodeId": "1265:8670",
+        "thumbnail": "/components/chat-bubble/state-att-preview-photo.png",
+        "intrinsicWidth": 1456,
+        "intrinsicHeight": 604,
+        "props": {
+          "State": "Att Preview Photo"
+        }
+      },
+      {
+        "id": "state-video-animation",
+        "name": "Video Animation",
+        "rawName": "State=Video Animation",
+        "figmaNodeId": "1176:6237",
+        "thumbnail": "/components/chat-bubble/state-video-animation.png",
+        "intrinsicWidth": 1616,
+        "intrinsicHeight": 621,
+        "props": {
+          "State": "Video Animation"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "voice-recording-bar",
+    "name": "Voice Recording Bar",
+    "category": "Voice Recorder",
+    "pageName": "\ud83d\udd34 Voice Recorder",
+    "figmaNodeId": "1261:6004",
+    "type": "COMPONENT_SET",
+    "variants": [
+      {
+        "id": "state-default",
+        "name": "Default",
+        "rawName": "State=Default",
+        "figmaNodeId": "1176:7693",
+        "thumbnail": "/components/voice-recording-bar/state-default.png",
+        "intrinsicWidth": 1456,
+        "intrinsicHeight": 216,
+        "props": {
+          "State": "Default"
+        }
+      },
+      {
+        "id": "state-info",
+        "name": "Info",
+        "rawName": "State=Info",
+        "figmaNodeId": "1261:6002",
+        "thumbnail": "/components/voice-recording-bar/state-info.png",
+        "intrinsicWidth": 1440,
+        "intrinsicHeight": 304,
+        "props": {
+          "State": "Info"
+        }
+      },
+      {
+        "id": "state-error",
+        "name": "Error",
+        "rawName": "State=Error",
+        "figmaNodeId": "1261:6003",
+        "thumbnail": "/components/voice-recording-bar/state-error.png",
+        "intrinsicWidth": 1440,
+        "intrinsicHeight": 304,
+        "props": {
+          "State": "Error"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "prompt-suggestions",
+    "name": "Prompt Suggestions",
+    "category": "Prompt Suggestions",
+    "pageName": "\ud83d\udd34 Prompt Suggestions",
+    "figmaNodeId": "1266:9063",
+    "type": "COMPONENT",
+    "variants": [
+      {
+        "id": "default",
+        "name": "Default",
+        "rawName": "Default",
+        "figmaNodeId": "1266:9063",
+        "thumbnail": "/components/prompt-suggestions/default.png",
+        "intrinsicWidth": 792,
+        "intrinsicHeight": 688,
+        "props": null
+      }
+    ]
+  },
+  {
+    "slug": "chat-side-bar-side-panel",
+    "name": "Chat Side bar / Side Panel",
+    "category": "Ask Zia Animation",
+    "pageName": "\ud83d\udd34 Ask Zia Animation",
+    "figmaNodeId": "1268:18715",
+    "type": "COMPONENT",
+    "variants": [
+      {
+        "id": "default",
+        "name": "Default",
+        "rawName": "Default",
+        "figmaNodeId": "1268:18715",
+        "thumbnail": "/components/chat-side-bar-side-panel/default.png",
+        "intrinsicWidth": 1696,
+        "intrinsicHeight": 3640,
+        "props": null
+      }
+    ]
+  }
+]
